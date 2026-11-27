@@ -5,7 +5,7 @@ export const site = {
   tagline: 'Kriya asli Indonesia',
   description:
     'Toko kriya dan hampers buatan tangan pengrajin desa: tenun ikat, keramik tanah liat, anyaman rotan, dan ukir kayu. Nama pembuatnya tertulis di setiap label. Dikirim dari Semarang.',
-  url: 'https://tema13.allfilldev.com',
+  url: 'https://tema14.allfilldev.com',
   city: 'Semarang',
   contact: {
     whatsapp: '62895326422692',
