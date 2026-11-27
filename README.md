@@ -29,6 +29,7 @@ Semua konten ada di `src/content/`:
 - `products.ts`: produk, harga, harga coret, varian, isi paket, minimal pesan
 - `catalog.ts`: daftar koleksi, filter cepat, rentang harga, urutan
 - `notes.ts`: artikel catatan
+- Logo All Fill Dev: satu warna, ganti warnanya lewat token `--color-logo` (dan `--color-logo-light` untuk latar gelap) di `src/app/globals.css`
 - Warna dan font: `src/app/globals.css` (blok `@theme`)
 
 Keranjang disimpan di localStorage browser.
@@ -48,4 +49,4 @@ Gambar di `public/images/` hasil generate dari dokumen "Prompt Generate Gambar: 
 Setelah mengganti gambar, hapus folder `.next` supaya cache gambar lama tidak terpakai.
 
 ## Deploy
-URL di `src/content/site.ts` (`site.url`) diisi `https://tema13.allfilldev.com`. Ganti kalau subdomainnya berbeda.
+URL di `src/content/site.ts` (`site.url`) diisi `https://tema14.allfilldev.com`. Ganti kalau subdomainnya berbeda.
