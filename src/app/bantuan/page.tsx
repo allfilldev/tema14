@@ -36,8 +36,8 @@ export default function BantuanPage() {
       </section>
 
       <section id="cara-pesan" className="container-page border-t border-line py-16 lg:py-20">
-        <h2 className="title-caps mb-10">Cara pesan</h2>
-        <ol className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <h2 data-reveal="" className="title-caps mb-10">Cara pesan</h2>
+        <ol data-reveal-stagger="" className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {orderSteps.map((s, i) => (
             <li key={s.title} className="border-t border-ink pt-5">
               <p className="mb-3 font-serif text-[30px] leading-none">{String(i + 1).padStart(2, '0')}</p>
@@ -50,8 +50,8 @@ export default function BantuanPage() {
 
       <section id="perawatan" className="bg-soft">
         <div className="container-page py-16 lg:py-20">
-          <h2 className="title-caps mb-10">Merawat produk</h2>
-          <div className="grid gap-x-12 gap-y-8 md:grid-cols-2">
+          <h2 data-reveal="" className="title-caps mb-10">Merawat produk</h2>
+          <div data-reveal-stagger="" className="grid gap-x-12 gap-y-8 md:grid-cols-2">
             {careGuides.map((c) => (
               <div key={c.title} className="border-t border-line-2 pt-5">
                 <h3 className="mb-2 font-serif text-xl">{c.title}</h3>
@@ -66,7 +66,7 @@ export default function BantuanPage() {
         <div className="grid items-center gap-8 bg-sun p-7 sm:p-12 lg:grid-cols-[1.4fr_1fr]">
           <div>
             <p className="eyebrow mb-2">Pesanan kantor</p>
-            <h2 className="mb-3 font-serif text-[24px] leading-snug lg:text-[30px]">Hampers untuk klien dan tim, mulai 20 kotak.</h2>
+            <h2 data-reveal="" className="mb-3 font-serif text-[24px] leading-snug lg:text-[30px]">Hampers untuk klien dan tim, mulai 20 kotak.</h2>
             <ul className="space-y-1.5">
               <li>Kartu dan stiker dengan logo perusahaan</li>
               <li>Isi disesuaikan dengan budget per kotak</li>
@@ -84,8 +84,8 @@ export default function BantuanPage() {
       </section>
 
       <section id="faq" className="container-page pb-20 lg:pb-24">
-        <h2 className="title-caps mb-8">Pertanyaan umum</h2>
-        <div className="max-w-[860px]">
+        <h2 data-reveal="" className="title-caps mb-8">Pertanyaan umum</h2>
+        <div data-reveal-stagger="" className="max-w-[860px]">
           {faqs.map((f) => (
             <details key={f.q} className="group border-t border-line py-5 last:border-b">
               <summary className="flex cursor-pointer items-center justify-between gap-4 font-serif text-lg leading-snug">

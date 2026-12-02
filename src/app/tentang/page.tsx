@@ -37,7 +37,7 @@ export default function TentangPage() {
         </div>
         <div className="min-w-0 flex-[1_1_420px] text-muted">
           <p className="eyebrow mb-3">Awal mula</p>
-          <h2 className="mb-5 font-serif text-[26px] leading-tight text-ink lg:text-[32px]">Bermula dari satu lemari kain titipan.</h2>
+          <h2 data-reveal="" className="mb-5 font-serif text-[26px] leading-tight text-ink lg:text-[32px]">Bermula dari satu lemari kain titipan.</h2>
           <p className="mb-4">Tahun 2019, seorang penenun dari Lombok menitipkan beberapa helai kain untuk dijual di Semarang. Kain itu habis dalam seminggu, dan pembelinya bertanya: siapa yang membuatnya?</p>
           <p className="mb-4">Pertanyaan itu jadi alasan kami ada. Sejak itu kami mencatat nama dan desa setiap pengrajin di label produk, dan menjual hanya barang yang asal-usulnya bisa kami ceritakan.</p>
           <p>Hampers kriya lahir belakangan, dari pembeli yang ingin memberi hadiah tapi tidak mau wadahnya berakhir di tempat sampah.</p>
@@ -46,8 +46,8 @@ export default function TentangPage() {
 
       <section className="bg-soft">
         <div className="container-page py-20 lg:py-24">
-          <h2 className="title-caps mb-12 text-center">Cara kami bekerja</h2>
-          <div className="grid gap-10 md:grid-cols-3 md:gap-12">
+          <h2 data-reveal="" className="title-caps mb-12 text-center">Cara kami bekerja</h2>
+          <div data-reveal-stagger="" className="grid gap-10 md:grid-cols-3 md:gap-12">
             {principles.map((p) => (
               <div key={p.n} className="border-t border-ink pt-6">
                 <p className="mb-3.5 font-serif text-[34px] leading-none">{p.n}</p>
@@ -63,7 +63,7 @@ export default function TentangPage() {
         <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
           <div>
             <p className="eyebrow mb-2 text-muted">Mitra pengrajin</p>
-            <h2 className="title-caps">Dari mana barang kami datang</h2>
+            <h2 data-reveal="" className="title-caps">Dari mana barang kami datang</h2>
           </div>
           <p className="max-w-[380px] text-muted">Setiap kelompok kami kunjungi minimal sekali setahun untuk menyepakati harga dan jadwal produksi.</p>
         </div>
@@ -102,12 +102,12 @@ export default function TentangPage() {
 
       <section className="container-page grid gap-6 py-20 md:grid-cols-2 lg:py-24">
         <div className="bg-sun p-7 sm:p-11">
-          <h2 className="mb-2.5 font-serif text-[22px] leading-snug sm:text-2xl">Punya kelompok pengrajin?</h2>
+          <h2 data-reveal="" className="mb-2.5 font-serif text-[22px] leading-snug sm:text-2xl">Punya kelompok pengrajin?</h2>
           <p className="mb-6">Kami selalu mencari mitra baru. Ceritakan teknik dan produk kalian lewat WhatsApp.</p>
           <a href={WA_CONTACT_URL} target="_blank" rel="noopener noreferrer" className="btn bg-ink text-white hover:bg-black">Ajukan kerja sama</a>
         </div>
         <div className="border border-ink p-7 sm:p-11">
-          <h2 className="mb-2.5 font-serif text-[22px] leading-snug sm:text-2xl">Hadiah untuk klien dan tim?</h2>
+          <h2 data-reveal="" className="mb-2.5 font-serif text-[22px] leading-snug sm:text-2xl">Hadiah untuk klien dan tim?</h2>
           <p className="mb-6 text-muted">Hampers kriya mulai 20 kotak, dengan kartu dan stiker berlogo perusahaan.</p>
           <Link href="/belanja/hampers?filter=untuk-kantor" className="btn border border-ink hover:bg-ink hover:text-white">Lihat hampers kantor</Link>
         </div>

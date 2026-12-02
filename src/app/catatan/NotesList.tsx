@@ -19,7 +19,7 @@ export function NotesList() {
 
   return (
     <>
-      <div role="group" aria-label="Kategori catatan" className="no-scrollbar -mx-[var(--gutter)] flex gap-2 overflow-x-auto px-[var(--gutter)] pb-1 sm:flex-wrap sm:justify-center">
+      <div data-reveal-stagger="" role="group" aria-label="Kategori catatan" className="no-scrollbar -mx-[var(--gutter)] flex gap-2 overflow-x-auto px-[var(--gutter)] pb-1 sm:flex-wrap sm:justify-center">
         {['Semua', ...noteTags].map((t) => (
           <button
             key={t}
@@ -54,7 +54,7 @@ export function NotesList() {
         )}
 
         {shown.length > 0 && (
-          <div className="mt-4 grid gap-x-14 md:grid-cols-2">
+          <div data-reveal-stagger="" className="mt-4 grid gap-x-14 md:grid-cols-2">
             {shown.map((n) => (
               <Link key={n.slug} href={`/catatan/${n.slug}`} className="group grid grid-cols-[96px_minmax(0,1fr)] items-center gap-5 border-b border-line py-6 sm:grid-cols-[120px_minmax(0,1fr)] sm:gap-5.5 sm:py-7">
                 <span className="relative aspect-square overflow-hidden bg-soft">

@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Icon } from '@/components/Icon';
@@ -16,13 +17,13 @@ export default function HomePage() {
     <>
       {/* Hero: header transparan menumpang di atas foto (lihat .site-header di globals.css). */}
       <section className="relative -mt-[var(--header-h)] h-[80svh] min-h-[540px] overflow-hidden lg:h-[760px]">
-        <Image src="/images/hero.webp" alt="Penenun bekerja di teras rumah kayu" fill priority sizes="100vw" className="object-cover object-[center_35%]" />
+        <Image src="/images/hero.webp" alt="Penenun bekerja di teras rumah kayu" fill priority sizes="100vw" className="hero-zoom object-cover object-[center_35%]" />
         <div className="absolute inset-0 bg-[linear-gradient(to_bottom,rgba(0,0,0,0.4),rgba(0,0,0,0)_24%,rgba(0,0,0,0)_45%,rgba(0,0,0,0.6))]" />
         <div className="absolute inset-x-0 bottom-14 px-5 text-center text-white lg:bottom-22">
           <h1 className="mx-auto max-w-4xl font-serif text-[26px] leading-snug font-normal tracking-[0.12em] uppercase sm:text-[34px] lg:text-[46px] lg:tracking-[0.16em]">
             Setiap simpul punya nama pembuatnya
           </h1>
-          <Link href="/belanja" className="btn mt-6 bg-white text-ink hover:bg-sun lg:mt-7">
+          <Link href="/belanja" style={{ '--d': 3 } as CSSProperties} className="hero-in btn press mt-6 bg-white text-ink hover:bg-sun lg:mt-7">
             Mulai menjelajah
           </Link>
         </div>
@@ -32,11 +33,11 @@ export default function HomePage() {
       <section className="container-page flex flex-wrap gap-x-16 gap-y-8 py-20 lg:py-28">
         <div className="min-w-0 flex-[1_1_380px]">
           <p className="eyebrow mb-3.5 text-muted">Kenapa Karsa</p>
-          <h2 className="font-serif text-[28px] leading-tight sm:text-[34px] lg:text-[42px]">
+          <h2 data-reveal="" className="font-serif text-[28px] leading-tight sm:text-[34px] lg:text-[42px]">
             Belanja yang ikut <em className="mark-sun">menjaga tradisi</em> tetap hidup.
           </h2>
         </div>
-        <ol className="min-w-0 flex-[1.4_1_560px]">
+        <ol data-reveal-stagger="" className="min-w-0 flex-[1.4_1_560px]">
           {values.map((v) => (
             <li key={v.n} className="grid grid-cols-[48px_minmax(0,1fr)] gap-4 border-t border-line py-6 sm:grid-cols-[64px_minmax(0,1fr)] sm:gap-5">
               <span className="font-serif text-[26px] leading-none sm:text-[30px]">{v.n}</span>
@@ -54,11 +55,11 @@ export default function HomePage() {
         <div className="mb-8 flex flex-wrap items-end justify-between gap-4 lg:mb-9">
           <div>
             <p className="eyebrow mb-2 text-muted">Paling dicari bulan ini</p>
-            <h2 className="title-caps">Favorit pelanggan</h2>
+            <h2 data-reveal="" className="title-caps">Favorit pelanggan</h2>
           </div>
           <Link href="/belanja/favorit" className="link-caps">Lihat semua favorit</Link>
         </div>
-        <div className="grid grid-cols-2 gap-x-4 gap-y-10 lg:grid-cols-4 lg:gap-7">
+        <div data-reveal-stagger="" className="grid grid-cols-2 gap-x-4 gap-y-10 lg:grid-cols-4 lg:gap-7">
           {favorites.map((p) => (
             <ProductCard key={p.slug} product={p} variant="favorit" />
           ))}
@@ -74,7 +75,7 @@ export default function HomePage() {
               Koleksi baru: tenun ikat Lombok
             </Link>
           </div>
-          <div className="min-w-0 flex-[1_1_520px]">
+          <div data-reveal-stagger="" className="min-w-0 flex-[1_1_520px]">
             <p className="eyebrow mb-2.5 text-muted">Pilih dari cara membuatnya</p>
             <h2 className="title-caps mb-7">Jelajahi menurut teknik</h2>
             {techniques.map((t) => (
@@ -97,9 +98,9 @@ export default function HomePage() {
         <div className="container-page flex flex-wrap-reverse items-center gap-x-16 gap-y-10 py-20 lg:py-24">
           <div className="min-w-0 flex-[1_1_520px]">
             <p className="eyebrow mb-2.5">Hadiah yang tidak berakhir di tempat sampah</p>
-            <h2 className="mb-3.5 font-serif text-[30px] leading-tight tracking-[0.12em] uppercase lg:text-[44px]">Hampers Kriya</h2>
+            <h2 data-reveal="" className="mb-3.5 font-serif text-[30px] leading-tight tracking-[0.12em] uppercase lg:text-[44px]">Hampers Kriya</h2>
             <p className="mb-8 max-w-[520px]">Wadahnya tas tenun, kain pembungkus, atau kotak jati yang tetap dipakai setelah isinya habis. Kartu ucapan kami tulis tangan.</p>
-            <ul className="border-t border-ink">
+            <ul data-reveal-stagger="" className="border-t border-ink">
               {homeHampers.map(({ slug, items }) => {
                 const p = getProduct(slug)!;
                 return (
@@ -156,7 +157,7 @@ export default function HomePage() {
       {/* Catatan */}
       <section id="catatan" className="container-page py-20 lg:py-28">
         <div className="mb-8 flex flex-wrap items-end justify-between gap-4 lg:mb-9">
-          <h2 className="title-caps">Catatan dari bengkel</h2>
+          <h2 data-reveal="" className="title-caps">Catatan dari bengkel</h2>
           <Link href="/catatan" className="link-caps">Semua catatan</Link>
         </div>
         <div className="flex flex-wrap gap-12">
@@ -168,7 +169,7 @@ export default function HomePage() {
             <h3 className="mb-2 font-serif text-xl leading-snug group-hover:underline group-hover:underline-offset-4 sm:text-2xl">{featured.title}</h3>
             <p className="text-muted">{featured.excerpt}</p>
           </Link>
-          <div className="flex min-w-0 flex-[1_1_380px] flex-col">
+          <div data-reveal-stagger="" className="flex min-w-0 flex-[1_1_380px] flex-col">
             {rest.slice(0, 3).map((n) => (
               <Link key={n.slug} href={`/catatan/${n.slug}`} className="group block border-t border-line py-6">
                 <p className="eyebrow mb-1.5 text-muted">{n.tag}</p>

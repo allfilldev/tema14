@@ -27,7 +27,7 @@ export function Price({ price, compareAt, className }: { price: number; compareA
 
 export function Badge({ children, large }: { children: React.ReactNode; large?: boolean }) {
   return (
-    <span className={cn('caps absolute bg-sale text-[11px] tracking-[0.12em] text-white', large ? 'top-4 left-4 px-2.5 py-1.5' : 'top-3 left-3 px-2 py-1')}>
+    <span className={cn('pc-tag caps absolute bg-sale text-[11px] tracking-[0.12em] text-white', large ? 'top-4 left-4 px-2.5 py-1.5' : 'top-3 left-3 px-2 py-1')}>
       {children}
     </span>
   );
@@ -43,17 +43,22 @@ export function ProductCard({ product: p, variant = 'katalog', sizes, priority }
   const badge = variant !== 'mini' ? badgeText(p) : undefined;
   const center = variant !== 'favorit';
   return (
-    <Link href={`/produk/${p.slug}`} className={cn('group block', center && 'text-center')}>
-      <div className={cn('relative overflow-hidden bg-soft', variant === 'favorit' ? 'aspect-[4/5]' : 'aspect-square')}>
+    <Link href={`/produk/${p.slug}`} className={cn('pc group block', center && 'text-center')}>
+      <div className={cn('pc-shine relative overflow-hidden bg-soft', variant === 'favorit' ? 'aspect-[4/5]' : 'aspect-square')}>
         <Image
           src={p.images[0]}
           alt={p.name}
           fill
           priority={priority}
           sizes={sizes ?? '(min-width: 1024px) 25vw, 50vw'}
-          className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+          className="pc-img object-cover"
         />
         {badge && <Badge>{badge}</Badge>}
+        {variant !== 'mini' && (
+          <span aria-hidden="true" className="pc-cta caps absolute inset-x-3 bottom-3 bg-white/95 py-2.5 text-center text-[11px] tracking-[0.16em] text-ink">
+            Lihat detail
+          </span>
+        )}
       </div>
       {variant === 'favorit' && <p className="mt-4 mb-1 text-xs tracking-[0.08em] text-muted">Buatan {p.makerShort}</p>}
       {variant === 'katalog' && <p className="mt-4 mb-1 text-xs text-muted">{p.summary}</p>}
